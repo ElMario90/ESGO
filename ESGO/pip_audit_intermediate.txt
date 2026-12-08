@@ -1,0 +1,23 @@
+/Users/user/Downloads/ESGO/.venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Found 18 known vulnerabilities in 6 packages
+Name       Version ID                  Fix Versions
+---------- ------- ------------------- ------------
+filelock   3.19.1  PYSEC-2026-1375     3.20.1
+filelock   3.19.1  PYSEC-2026-1374     3.20.3
+filelock   3.19.1  GHSA-8mx5-7m5m-r77g 4.2.1
+filelock   3.19.1  GHSA-69hj-f68j-2879 4.2.1
+msgpack    1.1.2   PYSEC-2026-3625     1.2.1
+msgpack    1.1.2   GHSA-j586-36cw-2gc2 1.2.3
+pip        26.0.1  PYSEC-2026-196      26.1.2
+pip        26.0.1  PYSEC-2026-2875     26.1
+pip        26.0.1  PYSEC-2026-2876     26.1
+pip        26.0.1  PYSEC-2026-3721     26.2
+requests   2.32.5  PYSEC-2026-2275     2.33.0
+setuptools 82.0.1  PYSEC-2026-3447     83.0.0
+setuptools 82.0.1  GHSA-xmj3-9gf7-h52w 84.1.0
+urllib3    2.6.3   PYSEC-2026-142      2.7.0
+urllib3    2.6.3   PYSEC-2026-141      2.7.0
+urllib3    2.6.3   PYSEC-2026-4177     2.8.0
+urllib3    2.6.3   PYSEC-2026-4176     2.8.0
+urllib3    2.6.3   PYSEC-2026-4175     2.8.0
